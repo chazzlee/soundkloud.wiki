@@ -1,96 +1,101 @@
 ```js
-    {
-       entities: {
-            users: {
-                all: {
-                    "1": {
-                        id: "1"
-                    }
-                },
-                ids: ["1"]
-            },
-            albums: {
-                all: {
-                    "1": {
-                        id: "1"
-                    }
-                },
-                ids: ["1"]
-            },
-            artists: {
-                all: {
-                    "1": {
-                        id: "1"
-                    }
-                },
-                ids: ["1"]
-            },
-            genres: {
-                all: {
-                    "1": {
-                        id: "1"
-                    }
-                },
-                ids: ["1"]
-            },
-            comments: {
-                all: {
-                    "1": {
-                        id: "1"
-                    }
-                },
-                ids: ["1"]
-            },
-            tracks: {
-                all: {
-                    "1": {
-                        id: "1"
-                    }
-                },
-                ids: ["1"]
-            },
-            activities: {
-                all: {
-                    "1": {
-                        id: "1"
-                    }
-                },
-                ids: ["1"]
-            },
-            follows: {
-                all: {
-                    "1": {
-                        id: "1"
-                    }
-                },
-                ids: ["1"]
-            },
-            likes: {
-                all: {
-                    "1": {
-                        id: "1"
-                    }
-                },
-                ids: ["1"]
-            },
-            tags: {
-                all: {
-                    "1": {
-                        id: "1"
-                    }
-                },
-                ids: ["1"]
-            }
+const state = {
+  auth: {
+    current: {
+      id: 1,
+      email: "demo@demo.com",
+      displayName: "Demo User",
+      age: 100,
+      gender: "none",
+      location: null,
+      slug: "demo-user",
+      photo: "https://path-to-photo.url",
+    },
+  },
+  discover: {
+    error: null,
+    loading: false,
+    loaded: false,
+    entities: {
+      recentlyPlayed: {
+        1: {
+          id: 1,
+          title: "Pry To",
+          artist: "Dave Abbruzzese",
+          privacy: "private",
+          tags: [],
+          cover: null,
+          permalink: "/gracia/pry-to",
         },
-        session: {
-            currentUser: "1"
+        mostPlayed: {
+          1: {
+            id: 1,
+            title: "Pry To",
+            artist: "Dave Abbruzzese",
+            privacy: "private",
+            tags: [],
+            cover: null,
+            permalink: "/gracia/pry-to",
+          },
         },
-        errors: {
-            auth: ["Invalid credentials"]
+        byGenres: {
+          pop: {
+            1: {
+              id: 1,
+              title: "Pry To",
+              artist: "Dave Abbruzzese",
+              privacy: "private",
+              tags: [],
+              cover: null,
+              permalink: "/gracia/pry-to",
+            },
+          },
+          rock: {
+            1: {
+              id: 1,
+              title: "Pry To",
+              artist: "Dave Abbruzzese",
+              privacy: "private",
+              tags: [],
+              cover: null,
+              permalink: "/gracia/pry-to",
+            },
+          },
         },
-        ui: {
-            modal: false,
-            loading: false
-        }
-    }
+      },
+    },
+    tracks: {
+      error: null,
+      loading: false,
+      loaded: true,
+      current: null,
+      nowPlaying: null,
+      entities: {
+        1: {
+          id: 1,
+          title: "Pry To",
+          artist: "Dave Abbruzzese",
+          privacy: "private",
+          tags: [],
+          cover: null,
+          permalink: "/gracia/pry-to",
+          replies: [],
+        },
+      },
+    },
+    genres: {
+      error: null,
+      loading: false,
+      loaded: true,
+      entities: {
+        15: {
+          id: 15,
+          label: "Metal",
+          name: "metal",
+        },
+      },
+    },
+  },
+};
+
 ```
