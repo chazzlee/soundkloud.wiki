@@ -1,7 +1,7 @@
 ## Frontend Routes
 
 - `/`
--- home/login modal/register modal
+  - home/login modal/register modal
 
 - `/discover`
 - `/logout`
