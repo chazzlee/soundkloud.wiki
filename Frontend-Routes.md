@@ -1,14 +1,14 @@
 ## Frontend Routes
 
 - `/`
-  - landing page
+  - Landing page
   - Signin modal
   - Register modal
 
 - `/discover`
-  - discover page
+  - DiscoverPage
 - `/logout`
-  - logout
+  - Logout
 
 - `/:user/:trackSlug`
   - TrackShowPage
