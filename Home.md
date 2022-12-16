@@ -1,8 +1,8 @@
 Welcome to the soundcloud_clone wiki!
 
-# SoundKloud (PENDING) Proposal
+# SoundKloud Design Documents
 
-[SoundKloud]() (...)
+[SoundKloud](https://soundkloud-rails.onrender.com/)
 
 - [MVP List](mvp-list)
 - [Schema](database-schema)
