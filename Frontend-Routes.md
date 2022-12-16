@@ -1,11 +1,12 @@
 ## Frontend Routes
 
-- `/` (home/create account)
+- `/`
+-- home/login modal/register modal
+
 - `/discover`
-- `/signin`
 - `/logout`
-- `/feed`
-- `/users/:id`
+- `/:user/:trackSlug`
+
 - `/tracks`
 - `/tracks/new`
 - `/tracks/:id`
