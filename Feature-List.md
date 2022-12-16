@@ -20,13 +20,13 @@ Soundkloud, a Soundcloud clone, is a social media application that allows users 
 + Users can upload images as cover art for their uploads
 + Users can upload avatars for their profiles
 
-## 4. Dashboard and Profile
+## 5. Dashboard and Profile
 * Users have a private dashboard of their uploads
 
-## 5. Comments
+## 6. Comments
 + Users can comment on tracks
 
-## 6. Production README
+## 7. Production README
 
 
 
