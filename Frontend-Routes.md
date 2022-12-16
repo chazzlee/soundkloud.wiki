@@ -1,14 +1,18 @@
 ## Frontend Routes
 
 - `/`
-  - home/login modal/register modal
+  - landing page
+  - Signin modal
+  - Register modal
 
 - `/discover`
+  - discover page
 - `/logout`
-- `/:user/:trackSlug`
+  - logout
 
-- `/tracks`
-- `/tracks/new`
-- `/tracks/:id`
-- `/playlists`
-- `/playlists/:id`
+- `/:user/:trackSlug`
+  - TrackShowPage
+- `/upload`
+  - UploadNewTrackPage
+- `/:slug`
+  - UserProfilePage
