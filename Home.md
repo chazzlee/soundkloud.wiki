@@ -9,5 +9,4 @@ Welcome to the soundcloud_clone wiki!
 - [Frontend Routes](frontend-routes)
 - [Backend Routes](backend-routes)
 - [Sample State](sample-state)
-- [Component Hierarchy](component-hierarchy)
 - [Wireframes](wireframes)
