@@ -4,8 +4,8 @@ Welcome to the soundcloud_clone wiki!
 
 [SoundKloud](https://soundkloud-rails.onrender.com/)
 
-- [MVP List](mvp-list)
-- [Schema](database-schema)
+- [Feature List](feature-list)
+- [Database Schema](database-schema)
 - [Frontend Routes](frontend-routes)
 - [Backend Routes](backend-routes)
 - [Sample State](sample-state)
