@@ -1,4 +1,4 @@
-Welcome to the soundcloud_clone wiki!
+Welcome to the SoundKloud wiki!
 
 # SoundKloud Design Documents
 
